@@ -32,24 +32,24 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-09 by Bank of Israel — 14 rates. Updated 2026-12-09.</summary>
+<summary>Table as text: published 2026-12-10 by Bank of Israel — 14 rates. Updated 2026-12-10.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | ILS | reference | 2.1642 |
-| CAD | ILS | reference | 2.3065 |
-| CHF | ILS | reference | 3.8449 |
-| DKK | ILS | reference | 0.4781 |
-| EGP | ILS | reference | 0.0607 |
-| EUR | ILS | reference | 3.5733 |
-| GBP | ILS | reference | 4.2846 |
-| JOD | ILS | reference | 4.6361 |
-| JPY | ILS | reference | 0.020381 |
+| AUD | ILS | reference | 2.1636 |
+| CAD | ILS | reference | 2.2975 |
+| CHF | ILS | reference | 3.8248 |
+| DKK | ILS | reference | 0.4775 |
+| EGP | ILS | reference | 0.0606 |
+| EUR | ILS | reference | 3.5688 |
+| GBP | ILS | reference | 4.2773 |
+| JOD | ILS | reference | 4.6329 |
+| JPY | ILS | reference | 0.020379 |
 | LBP | ILS | reference | 0.00004 |
-| NOK | ILS | reference | 0.3335 |
-| SEK | ILS | reference | 0.3177 |
-| USD | ILS | reference | 3.287 |
-| ZAR | ILS | reference | 0.1884 |
+| NOK | ILS | reference | 0.3353 |
+| SEK | ILS | reference | 0.3167 |
+| USD | ILS | reference | 3.285 |
+| ZAR | ILS | reference | 0.1886 |
 
 </details>
 
